@@ -33,7 +33,7 @@ let peak = 0;
 // ---------- TIME ----------
 function isSchoolTime() {
   const h = new Date().getHours();
-  return h >= 8 && h < 15;
+  return h >= 8 && h < 17;
 }
 
 function getDay() {
@@ -60,7 +60,7 @@ function getCurrentPeriod() {
 // ---------- START ----------
 document.getElementById("startBtn").onclick = async () => {
   if (!isSchoolTime()) {
-    alert("Works only between 8 AM – 3:10 PM");
+    alert("Works only between 8 AM – 5:00 PM");
     return;
   }
 
@@ -168,3 +168,4 @@ document.addEventListener("mousemove",e=>{
   bg.style.left=e.clientX+"px";
   bg.style.top=e.clientY+"px";
 });
+
